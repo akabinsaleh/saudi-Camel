@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07080d" />
+  <title>Camel — Home</title>
+  <meta name="description" content="A scroll-scrubbed cinematic film about the camel." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./MyStyle.css" />
+</head>
+<body class="page page--home">
+
+  <!-- ===== Preloader ===== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__bg" aria-hidden="true"></div>
+    <div class="loader__inner">
+      <p class="loader__eyebrow">A web design project</p>
+      <h1 class="loader__name">Al-Yamama <em>University</em></h1>
+      <span class="loader__rule" aria-hidden="true"></span>
+      <p class="loader__authors">Abdulaziz&nbsp;Alsaleh <em>&amp;</em> Rayan&nbsp;Alshawar</p>
+      <div class="loader__bar"><span></span></div>
+      <p class="loader__hint">Loading the film</p>
+    </div>
+  </div>
+
+  <!-- ===== Site header (logo + nav) ===== -->
+  <header class="nav" id="header">
+    <div class="nav__layer nav__layer--blur"  aria-hidden="true"></div>
+    <div class="nav__layer nav__layer--sheen" aria-hidden="true"></div>
+
+    <a class="nav__brand" href="./index.html" aria-label="Camel — home">
+      <span class="nav__dot" aria-hidden="true"></span>
+      <span class="nav__word">Camel</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="./index.html"   class="is-current">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./contact.html">Contact</a>
+      <a href="./product.html">Products</a>
+    </nav>
+  </header>
+
+  <!-- ===== Source video (offscreen) ===== -->
+  <video
+    id="film-source"
+    src="./video.mp4"
+    muted playsinline webkit-playsinline preload="auto"
+    aria-hidden="true"
+  ></video>
+
+  <!-- ===== Display canvas ===== -->
+  <canvas id="film" class="film" aria-hidden="true"></canvas>
+
+  <!-- ===== Scroll-length spacer ===== -->
+  <main id="top" class="scroller"></main>
+
+  <!-- ===== Editorial essay ===== -->
+  <article class="essay" id="essay">
+    <div class="essay__inner">
+      <p class="essay__eyebrow">Field Notes · No. 01</p>
+      <h2 class="essay__title">On the Camel</h2>
+      <p class="essay__lead">
+        A creature engineered by sandstorms — patient, ungainly, indispensable.
+        For four thousand years it has carried our weight across deserts that
+        would have killed any horse.
+      </p>
+
+      <figure class="essay__figure">
+        <img src="./product%201.png" alt="Studio reference of the subject" />
+        <figcaption>Reference plate · Camel · 2026.</figcaption>
+      </figure>
+
+      <h3 class="essay__h3">Three species, three fates</h3>
+      <ol class="essay__list essay__list--ordered">
+        <li><em>Camelus dromedarius</em> — the Arabian, single-humped, the one most people picture; some 94 % of all living camels.</li>
+        <li><em>Camelus bactrianus</em> — the Bactrian, two-humped, domesticated across Mongolia and the silk-route steppe.</li>
+        <li><em>Camelus ferus</em> — the wild Bactrian, fewer than a thousand left, almost entirely in the Gobi and Taklamakan.</li>
+      </ol>
+
+      <h3 class="essay__h3">What the desert built into them</h3>
+      <ul class="essay__list essay__list--bulleted">
+        <li>A nose that can close on command, sealing against sandstorms.</li>
+        <li>Two rows of long lashes, then a third translucent eyelid that blinks sand away while the camel keeps walking.</li>
+        <li>Footpads that splay under load and shrink back when the leg lifts, so the foot leaves the sand without dragging.</li>
+        <li>A hump of fat — not water — that the body metabolises into both energy and water on the way down.</li>
+        <li>A core temperature that drifts six degrees through the day without distress, so it doesn't waste water on sweat until it absolutely has to.</li>
+      </ul>
+
+      <h3 class="essay__h3">By the numbers</h3>
+      <div class="essay__table-wrap">
+        <table class="essay__table">
+          <thead>
+            <tr><th>Species</th><th>Humps</th><th>Adult weight</th><th>Native range</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><em>C. dromedarius</em></td><td>1</td><td>400 – 600 kg</td><td>N. Africa, Arabia, Australia</td><td>Domesticated</td></tr>
+            <tr><td><em>C. bactrianus</em></td><td>2</td><td>300 – 1,000 kg</td><td>Central Asia</td><td>Domesticated</td></tr>
+            <tr><td><em>C. ferus</em></td><td>2</td><td>300 – 690 kg</td><td>Gobi, Taklamakan</td><td>Critically Endangered</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== Site footer (shared across all pages) ===== -->
+  <footer class="site-foot">
+    <div class="site-foot__inner">
+      <div class="site-foot__col">
+        <p class="site-foot__label">Students</p>
+        <p>Abdulaziz Alsaleh</p>
+        <p>Rayan Alshawar</p>
+      </div>
+      <div class="site-foot__col">
+        <p class="site-foot__label">Course</p>
+        <p>CIS 201</p>
+        <p>Mrs Sara Sabag</p>
+      </div>
+      <div class="site-foot__col">
+        <p class="site-foot__label">Copyright</p>
+        <p>@Alyamamah University 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./Myjs.js"></script>
+</body>
+</html>
